@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>画像切り替え</title>
+<style>
+  body { margin: 0; background: #fff; display: flex; flex-direction: column; height: 100vh; }
+  img { flex: 9; object-fit: contain; width: 100%; background: white; }
+  .buttons { flex: 1; display: flex; }
+  button { flex: 1; font-size: 2em; }
+</style>
+</head>
+<body>
+  <img id="display" src="ni.jpg">
+  <div class="buttons">
+    <button onmousedown="show('a.jpg')" onmouseup="show('ni.jpg')">あ</button>
+    <button onmousedown="show('i.jpg')" onmouseup="show('ni.jpg')">い</button>
+    <button onmousedown="show('u.jpg')" onmouseup="show('ni.jpg')">う</button>
+    <button onmousedown="show('e.jpg')" onmouseup="show('ni.jpg')">え</button>
+    <button onmousedown="show('o.jpg')" onmouseup="show('ni.jpg')">お</button>
+    <button onmousedown="show('n.jpg')" onmouseup="show('ni.jpg')">ん</button>
+    <button onmousedown="show('be.jpg')" onmouseup="show('ni.jpg')">べ</button>
+  </div>
+<script>
+function show(image) {
+  document.getElementById("display").src = image;
+}
+</script>
+</body>
+</html>
